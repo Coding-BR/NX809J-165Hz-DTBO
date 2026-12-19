@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+device-backup-*/
+release-v*/
+offline-candidate/
+compatibility-report.json
+offline-tools/panel-diff.txt
