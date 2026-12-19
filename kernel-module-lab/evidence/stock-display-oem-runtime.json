@@ -1,0 +1,308 @@
+{
+  "capture_completed": true,
+  "original_state_restored": true,
+  "mode": "stock_oem",
+  "stages": [
+    {
+      "requested_hz": 144,
+      "sf_reported_hz": [
+        144.0,
+        144.0
+      ],
+      "events": {
+        "connector": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "valid": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find": {
+          "calls": 220,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "validate": {
+          "calls": 219,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "set": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "switch": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "post": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find_ret": {
+          "calls": 220,
+          "negative_returns": 0,
+          "reported_returns": 220
+        },
+        "validate_ret": {
+          "calls": 219,
+          "negative_returns": 0,
+          "reported_returns": 219
+        },
+        "set_ret": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 1
+        }
+      },
+      "mode_arguments_hz": {
+        "find": {
+          "144": 219,
+          "60": 1
+        },
+        "set": {
+          "144": 1
+        },
+        "validate": {
+          "144": 218,
+          "60": 1
+        }
+      },
+      "oem_result_hz": 144,
+      "trace_entries": 882,
+      "trace_entries_written": 882
+    },
+    {
+      "requested_hz": 120,
+      "sf_reported_hz": [
+        120.0,
+        60.0
+      ],
+      "events": {
+        "connector": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "valid": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find": {
+          "calls": 309,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "validate": {
+          "calls": 308,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "set": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "switch": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "post": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find_ret": {
+          "calls": 309,
+          "negative_returns": 0,
+          "reported_returns": 309
+        },
+        "validate_ret": {
+          "calls": 308,
+          "negative_returns": 0,
+          "reported_returns": 308
+        },
+        "set_ret": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 1
+        }
+      },
+      "mode_arguments_hz": {
+        "find": {
+          "144": 3,
+          "120": 306
+        },
+        "validate": {
+          "120": 305,
+          "144": 3
+        },
+        "set": {
+          "120": 1
+        }
+      },
+      "oem_result_hz": 120,
+      "trace_entries": 1238,
+      "trace_entries_written": 1238
+    },
+    {
+      "requested_hz": 90,
+      "sf_reported_hz": [
+        90.0,
+        90.0
+      ],
+      "events": {
+        "connector": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "valid": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find": {
+          "calls": 217,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "validate": {
+          "calls": 216,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "set": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "switch": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "post": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find_ret": {
+          "calls": 217,
+          "negative_returns": 0,
+          "reported_returns": 217
+        },
+        "validate_ret": {
+          "calls": 216,
+          "negative_returns": 0,
+          "reported_returns": 216
+        },
+        "set_ret": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 1
+        }
+      },
+      "mode_arguments_hz": {
+        "set": {
+          "90": 1
+        },
+        "validate": {
+          "90": 216
+        },
+        "find": {
+          "90": 217
+        }
+      },
+      "oem_result_hz": 90,
+      "trace_entries": 870,
+      "trace_entries_written": 870
+    },
+    {
+      "requested_hz": 60,
+      "sf_reported_hz": [
+        60.0,
+        60.0
+      ],
+      "events": {
+        "connector": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "valid": {
+          "calls": 0,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find": {
+          "calls": 217,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "validate": {
+          "calls": 216,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "set": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "switch": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "post": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 0
+        },
+        "find_ret": {
+          "calls": 217,
+          "negative_returns": 0,
+          "reported_returns": 217
+        },
+        "validate_ret": {
+          "calls": 216,
+          "negative_returns": 0,
+          "reported_returns": 216
+        },
+        "set_ret": {
+          "calls": 1,
+          "negative_returns": 0,
+          "reported_returns": 1
+        }
+      },
+      "mode_arguments_hz": {
+        "set": {
+          "60": 1
+        },
+        "validate": {
+          "60": 216
+        },
+        "find": {
+          "60": 217
+        }
+      },
+      "oem_result_hz": 60,
+      "trace_entries": 870,
+      "trace_entries_written": 870
+    }
+  ],
+  "note": "SurfaceFlinger relata a taxa configurada. As chamadas podem incluir atividade concorrente. A cadência física não foi medida.",
+  "sf_measurement_source": "SurfaceFlinger --displays",
+  "mode_argument_interpretation": "Campo u32 no deslocamento 44 do segundo argumento. Inferido da referência e da correspondência das instruções de dsi_display_mode_match no stock.",
+  "original_mode_index": 4,
+  "restored_mode_index": 4
+}

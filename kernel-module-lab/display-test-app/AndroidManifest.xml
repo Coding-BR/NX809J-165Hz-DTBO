@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.nx809j.displaylab.probe">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35" />
+    <application android:label="NX809J Display Test" android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".ModeActivity" android:exported="true"
+            android:launchMode="singleTop" android:excludeFromRecents="true" />
+    </application>
+</manifest>

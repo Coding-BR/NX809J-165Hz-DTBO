@@ -40,7 +40,7 @@ O observador conta chamadas de `msm_drm:dsi_display_find_mode` quando `observe=1
 
 Alterações de temporização e oscilador podem causar falhas de tela, instabilidade ou danos ao painel. Um teste de módulo de kernel exige recuperação preparada e revisão específica.
 
-A [análise de seleção de modos](display-selection.pt-BR.md) registra a comparação com a fonte de referência e os resultados da compilação offline. A compatibilidade integral e a execução continuam sem validação.
+A [validação em execução](stock-display-runtime.pt-BR.md) registra a seleção dos modos originais. A [análise de seleção de modos](display-selection.pt-BR.md) registra a comparação com a fonte de referência e os resultados da compilação offline. A compatibilidade integral e a execução continuam sem validação.
 
 ## Referências
 

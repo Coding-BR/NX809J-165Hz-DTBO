@@ -1,0 +1,13 @@
+{
+  "services_jar_sha256": "de2ea85944937470bfed7a31fb3215392d0b99983976b250b27219dee7b8d364",
+  "mode_to_hz": {
+    "0": "automatic",
+    "1": 60,
+    "2": 90,
+    "3": 120,
+    "4": 144,
+    "5": 165,
+    "6": 185
+  },
+  "note": "Mapeamento do código do serviço. O painel pode anunciar menos modos."
+}

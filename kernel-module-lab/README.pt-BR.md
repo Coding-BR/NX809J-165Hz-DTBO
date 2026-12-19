@@ -15,7 +15,7 @@ Laboratório para desenvolver um módulo KernelSU que permita investigar 165 Hz 
 | Fonte de display de referência | Seis objetos compilados, driver completo ainda falha |
 | Observador do kernel 0.2.0 | Compilado offline, com 8 imports versionados validados |
 | Habilitação dinâmica de 165 Hz | Ainda não implementada ou validada |
-| Teste no painel | Não executado |
+| Modos originais no aparelho | Seleção e troca observadas em 60, 90, 120 e 144 Hz |
 
 A imagem de referência identifica o GKI utilizado no boot. O DTBO ativo e o msm_drm.ko coincidem com as cópias locais do REDMAGIC. Os demais módulos de fabricante não foram substituídos nesta etapa. Nenhuma partição foi gravada e nenhum módulo foi carregado.
 
@@ -29,7 +29,7 @@ A imagem de referência identifica o GKI utilizado no boot. O DTBO ativo e o msm
 - `evidence/validation-summary.json` e `evidence/runtime-symbol-summary.json` registram os resultados das comparações.
 - `evidence/private/` e `build/` são locais e ignorados pelo Git. Guardam configuração, binários e logs.
 
-Leia [a validação técnica](docs/validation.pt-BR.md) e [a análise de seleção de modos](docs/display-selection.pt-BR.md) antes de usar qualquer artefato.
+Leia [a validação técnica](docs/validation.pt-BR.md) a [análise de seleção de modos](docs/display-selection.pt-BR.md) e [o ensaio no aparelho](docs/stock-display-runtime.pt-BR.md) antes de usar qualquer artefato.
 
 ## Testes locais
 
@@ -98,7 +98,7 @@ Os arquivos de entrada devem ser as cópias locais correspondentes. O perfil con
 ## Próximas etapas
 
 1. Revisar as dependências de fabricante e a política de assinatura antes de qualquer teste de carga.
-2. Estudar o caminho de seleção de modos no `msm_drm` do aparelho e a forma de publicar um modo adicional.
+2. Usar a [validação dos modos originais](docs/stock-display-runtime.pt-BR.md) para projetar a publicação de um modo adicional.
 3. Projetar a sincronização entre DSI, PHY e sequências do oscilador, incluindo retorno aos modos originais.
 4. Planejar testes controlados e recuperação antes de carregar código no kernel.
 5. Medir a cadência física do painel. Uma indicação de 165 Hz no Android, sozinha, não comprova a frequência física.

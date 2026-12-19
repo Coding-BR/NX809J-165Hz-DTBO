@@ -46,6 +46,6 @@ O checkout parcial usa a rede. A exportação verifica os blobs Git e o SHA-256 
 
 ## Próximos passos
 
-A primeira verificação em execução deve observar a seleção e a troca dos modos originais, após revisar assinatura, políticas do aparelho e recuperação. A observação deve preceder qualquer alteração de temporização.
+A seleção e a troca dos modos originais foram observadas no aparelho por sondas temporárias. Veja [a validação em execução](stock-display-runtime.pt-BR.md). Qualquer alteração de temporização ainda exige revisão de assinatura, políticas do aparelho e recuperação.
 
 Para implementar um modo adicional, ainda é preciso identificar a fonte exata ou comprovar compatibilidade suficiente, integrar os dados do painel ao ciclo de vida do driver e testar a enumeração DRM, validação, troca e retorno. Um módulo externo não dispõe de uma API exportada para inserir modos nesse driver. Alterar apenas um valor de Hz não resolve a sincronização do painel. A medição física permanece pendente.
