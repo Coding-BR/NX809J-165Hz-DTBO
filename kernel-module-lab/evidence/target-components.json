@@ -1,0 +1,10 @@
+{
+  "kernel_release": "6.12.38-android16-OP-WILD",
+  "active_slot": "_a",
+  "dtbo_sha256": "87dc96ce89573fe0e03f9f1fc8841f9cab59de79162933b1ef0752feddc2df18",
+  "dtbo_matches_local_stock": true,
+  "msm_drm_sha256": "085adb77a7af8a9899f9a033cd08e88cc1d7eca5b072aaa93dca0468a0739d7f",
+  "msm_drm_matches_local_stock": true,
+  "vendor_modules_replaced": false,
+  "partitions_written": false
+}

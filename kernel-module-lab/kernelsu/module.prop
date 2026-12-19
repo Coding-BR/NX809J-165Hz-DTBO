@@ -1,0 +1,6 @@
+id=nx809j_display_lab
+name=NX809J Display Lab (diagnóstico)
+version=0.1.0
+versionCode=100
+author=Coding-BR
+description=Diagnóstico de display somente leitura. Esta versão não habilita 165 Hz.

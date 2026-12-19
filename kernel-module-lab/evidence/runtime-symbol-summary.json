@@ -1,0 +1,40 @@
+{
+  "imports_missing_from_compiled_kernel_table": 131,
+  "found_with_module_owner": 131,
+  "module_owner_counts": {
+    "altmode_glink": 5,
+    "clk_qcom": 2,
+    "crm_v2": 3,
+    "drm_display_helper": 36,
+    "dwc3_msm": 1,
+    "gh_irq_lend": 7,
+    "gh_mem_notifier": 2,
+    "gh_msgq": 4,
+    "gh_rm_drv": 6,
+    "hdcp_qseecom_dlkm": 14,
+    "llcc_qcom": 8,
+    "mem_buf_dev": 1,
+    "msm_dma_iommu_mapping": 1,
+    "msm_ext_display": 2,
+    "msm_hfi_core": 8,
+    "msm_hw_fence": 2,
+    "panel_event_notifier": 1,
+    "pinctrl_msm": 1,
+    "qcom_iommu_util": 2,
+    "qcom_ipc_logging": 3,
+    "qcom_scm": 4,
+    "qcom_va_minidump": 2,
+    "socinfo": 3,
+    "spmi_pmic_arb": 1,
+    "sync_fence": 1,
+    "synx_driver": 8,
+    "wcd_usbss_i2c": 3
+  },
+  "found_only_in_kernel": 0,
+  "not_found_in_kallsyms": 0,
+  "not_found_names": [],
+  "probe_symbol_owners": [
+    "msm_drm"
+  ],
+  "note": "A presença em kallsyms não comprova exportação, CRC ou permissão de carregamento."
+}

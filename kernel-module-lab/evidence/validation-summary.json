@@ -1,0 +1,23 @@
+{
+  "offline_checks_passed": true,
+  "observer_sha256": "8c8b3f558b551e5094a252fa85f181309dc5a7c941ebb97060c13ae14e8c0d17",
+  "observer_vermagic": "6.12.38-android16-OP-WILD SMP preempt mod_unload modversions aarch64",
+  "target_vermagic": "6.12.23-maybe-dirty-4k SMP preempt mod_unload modversions aarch64",
+  "vermagic_flags_match": true,
+  "observer_versioned_imports": 8,
+  "observer_missing_exports": [],
+  "observer_crc_mismatches": [],
+  "target_kernel_exports_comparison": {
+    "target_imports": 766,
+    "reference_exports": 18197,
+    "common": 635,
+    "matching_crc": 635,
+    "different_crc": 0,
+    "module_layout_matches": true,
+    "different_examples": [],
+    "note": "A comparação é parcial e não certifica ABI, assinatura ou carregamento."
+  },
+  "runtime_tested": false,
+  "display_165_enabled": false,
+  "note": "A comparação cobre símbolos exportados pelo kernel compilado. Dependências de fabricante e carregamento não foram validados."
+}

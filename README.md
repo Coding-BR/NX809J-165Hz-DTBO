@@ -192,3 +192,8 @@ S=$(getprop ro.boot.slot_suffix); dd if=/sdcard/dtbo_stock_backup.img of=/dev/bl
 
 **By:** Clenix / Kahraman ([KahramanEdit](https://github.com/KahramanEdit))
 *Built for the RedMagic 11 Pro (NX809J)*
+
+
+## Laboratório KernelSU para 165 Hz
+
+Consulte o [laboratório e o estado da validação](kernel-module-lab/README.pt-BR.md).

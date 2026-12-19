@@ -5,3 +5,7 @@ release-v*/
 offline-candidate/
 compatibility-report.json
 offline-tools/panel-diff.txt
+
+# KernelSU lab outputs and device-only evidence
+kernel-module-lab/build/
+kernel-module-lab/evidence/private/

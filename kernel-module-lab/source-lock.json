@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "device_kernel_release": "6.12.38-android16-OP-WILD",
+  "device_config_sha256": "b27002a3b225261145de654aedf8274fc4300e3ee82c27b3469057440d41d92c",
+  "image_sha256": "a9c78c14e7f34f2500f6e0c7af57738b6349cee9b793ae647be36e288e4062ff",
+  "release_zip_sha256": "0cc083f066c49444bb3ca4e6d21f5606efdb3f19065f861f2a8d3dae2c87443a",
+  "release_url": "https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/releases/tag/v2.4.0-r1",
+  "workflow_commit": "10f9741ee0bbff5adf69f3260019c7ec5ba63be1",
+  "workflow_job": "https://github.com/WildKernels/OnePlus_KernelSU_SUSFS/actions/runs/42640474750/job/129240032662",
+  "github_sources": {
+    "kernel": [
+      "OnePlusOSS/android_kernel_common_oneplus_sm8845",
+      "2eeabf09aa84e35236fdb82aba9b59b18b04ff9c"
+    ],
+    "ksun": [
+      "KernelSU-Next/KernelSU-Next",
+      "59c3efbd37580a124f8280f5761a8c317fc331e7"
+    ],
+    "susfs": [
+      "midori01/susfs4ksu",
+      "395a8c0c88d348e9fe7c14f66a456fde4653287c"
+    ],
+    "patches": [
+      "WildKernels/kernel_patches",
+      "b6690c6c66a05f873faf460daaaac1c84de9d720"
+    ],
+    "workflow": [
+      "WildKernels/OnePlus_KernelSU_SUSFS",
+      "10f9741ee0bbff5adf69f3260019c7ec5ba63be1"
+    ],
+    "bbg": [
+      "vc-teahouse/Baseband-guard",
+      "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082"
+    ]
+  },
+  "clang": {
+    "base": "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86",
+    "commit": "70a12c4fe88940ab2b0e6d763492dffa2f07e15a",
+    "directory": "clang-r547379",
+    "compiler_revision": "b718bcaf8c198c82f3021447d943401e3ab5bd54"
+  },
+  "notes": "A imagem do release coincide byte a byte com o kernel em boot_a. Os commits da árvore OnePlus e dos patches foram selecionados pelo histórico anterior ao build. A comparação parcial de ABI está em evidence/validation-summary.json."
+}

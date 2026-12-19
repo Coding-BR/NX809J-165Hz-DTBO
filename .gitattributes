@@ -1,1 +1,6 @@
 offline-tools/*.sh text eol=lf
+kernel-module-lab/**/*.sh text eol=lf
+kernel-module-lab/**/*.c text eol=lf
+kernel-module-lab/**/*.py text eol=lf
+kernel-module-lab/**/Makefile text eol=lf
+kernel-module-lab/**/*.prop text eol=lf
