@@ -1,0 +1,44 @@
+{
+  "panel": "qcom,mdss_dsi_bf375_rm692h5_6p8_magic_dsc_cmd",
+  "source_hashes": {
+    "stock_sha256": "87dc96ce89573fe0e03f9f1fc8841f9cab59de79162933b1ef0752feddc2df18",
+    "candidate_sha256": "5af91c04126f20bd09e9a86c47c92e7ca0d59b5900828d7f9e4b82ceb0c11a35",
+    "reference_sha256": "c44c2091b60f8b9576586aac31fd89485dc5161e1490dbd4f4d8ef6af9637a3b"
+  },
+  "profile_properties": 65,
+  "nominal_hz": 165,
+  "active_width": 1216,
+  "active_height": 2688,
+  "horizontal_components": {
+    "front_porch": 8,
+    "back_porch": 12,
+    "pulse": 8,
+    "left_border": 0,
+    "right_border": 0
+  },
+  "vertical_components": {
+    "front_porch": 56,
+    "back_porch": 8,
+    "pulse": 8,
+    "top_border": 0,
+    "bottom_border": 0
+  },
+  "horizontal_sum": 1244,
+  "vertical_sum": 2760,
+  "nominal_pixel_rate_hz_arithmetic": 566517600,
+  "mdp_transfer_us": 5454,
+  "command_counts": {
+    "on-command": 292,
+    "timing-switch-command": 119,
+    "off-command": 3
+  },
+  "restore_command_counts": {
+    "60": 116,
+    "90": 114,
+    "120": 116,
+    "144": 118
+  },
+  "hardware_validated": false,
+  "runtime_injection_implemented": false,
+  "note": "As somas são aritméticas dos campos do perfil. A taxa calculada não valida clocks, DSC, PHY ou comandos."
+}

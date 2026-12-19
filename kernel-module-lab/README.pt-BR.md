@@ -11,7 +11,9 @@ Laboratório para desenvolver um módulo KernelSU que permita investigar 165 Hz 
 | Verificação dos arquivos REDMAGIC | DTBO ativo e msm_drm coincidem com as cópias stock locais |
 | Fonte e compilador OP15r | Fixados em `source-lock.json` |
 | ABI estável GKI | `module_layout` coincide com o módulo do aparelho usando `KBUILD_GENDWARFKSYMS_STABLE=1` |
-| Observador do kernel | Compilado offline, com 8 imports versionados validados |
+| Caminho de seleção de modos | 21 funções analisadas no módulo stock |
+| Fonte de display de referência | Seis objetos compilados, driver completo ainda falha |
+| Observador do kernel 0.2.0 | Compilado offline, com 8 imports versionados validados |
 | Habilitação dinâmica de 165 Hz | Ainda não implementada ou validada |
 | Teste no painel | Não executado |
 
@@ -20,14 +22,14 @@ A imagem de referência identifica o GKI utilizado no boot. O DTBO ativo e o msm
 ## Arquivos
 
 - `source-lock.json` fixa versões, hashes e procedência.
-- `kmod/` contém o observador passivo. A opção `observe=1` registra uma sonda de contagem quando o módulo é carregado.
+- `kmod/` contém o observador. A opção `observe=1` tenta registrar cinco sondas de retorno com contadores em `stats`. Sem essa opção, nenhuma sonda é registrada.
 - `kernelsu/` contém os arquivos do ZIP de diagnóstico manual. Ele não habilita 165 Hz nem carrega um módulo no kernel.
 - `scripts/` contém a extração de perfil, a comparação de ABI, a verificação da imagem e a preparação de fontes.
 - `evidence/target-components.json` registra hashes publicáveis do aparelho.
 - `evidence/validation-summary.json` e `evidence/runtime-symbol-summary.json` registram os resultados das comparações.
 - `evidence/private/` e `build/` são locais e ignorados pelo Git. Guardam configuração, binários e logs.
 
-Leia [a validação técnica](docs/validation.pt-BR.md) antes de usar qualquer artefato.
+Leia [a validação técnica](docs/validation.pt-BR.md) e [a análise de seleção de modos](docs/display-selection.pt-BR.md) antes de usar qualquer artefato.
 
 ## Testes locais
 
@@ -100,3 +102,5 @@ Os arquivos de entrada devem ser as cópias locais correspondentes. O perfil con
 3. Projetar a sincronização entre DSI, PHY e sequências do oscilador, incluindo retorno aos modos originais.
 4. Planejar testes controlados e recuperação antes de carregar código no kernel.
 5. Medir a cadência física do painel. Uma indicação de 165 Hz no Android, sozinha, não comprova a frequência física.
+
+A procedência da fonte de display e os resultados da compilação isolada estão em `display-reference-lock.json` e `evidence/display-build-summary.json`. O observador permanece sem teste em execução.

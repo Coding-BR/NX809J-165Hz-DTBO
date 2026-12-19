@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0-only
 /*
- * Read-only display observer. It never changes panel settings or device trees.
- * The optional probe must be explicitly enabled with observe=1 at module load.
+ * Diagnostic observer for the NX809J display path.
+ * No panel data, timings, registers or device trees are changed.
+ * Probes are disabled unless observe=1 is supplied at module load.
  */
 #include <linux/atomic.h>
 #include <linux/errno.h>
@@ -12,70 +13,134 @@
 #include <linux/module.h>
 #include <linux/string.h>
 #include <linux/utsname.h>
+#include <linux/ptrace.h>
 
 #ifndef NX809J_EXPECTED_RELEASE
 #error "Set NX809J_EXPECTED_RELEASE in the build configuration"
 #endif
 
 static bool observe;
-static bool registered;
-static atomic64_t calls = ATOMIC64_INIT(0);
-
 module_param(observe, bool, 0400);
-MODULE_PARM_DESC(observe, "Temporarily observe mode lookups; default false");
+MODULE_PARM_DESC(observe, "Enable diagnostic return probes; default false");
 
-static int get_calls(char *buf, const struct kernel_param *kp)
-{
-	return scnprintf(buf, PAGE_SIZE, "%lld\n", atomic64_read(&calls));
+struct observer_probe {
+	const char *name;
+	struct kretprobe rp;
+	atomic64_t calls;
+	atomic64_t failures;
+	atomic_t last_rc;
+	bool registered;
+};
+
+static int observer_return(struct kretprobe_instance *instance,
+			   struct pt_regs *regs);
+
+#define OBSERVER_PROBE(symbol) {					\
+	.name = #symbol,						\
+	.rp = {							\
+		.kp = { .symbol_name = "msm_drm:" #symbol },	\
+		.handler = observer_return,			\
+		.maxactive = 64,					\
+	},								\
+	.calls = ATOMIC64_INIT(0),					\
+	.failures = ATOMIC64_INIT(0),					\
+	.last_rc = ATOMIC_INIT(0),					\
 }
 
-static const struct kernel_param_ops calls_ops = {
-	.get = get_calls,
+static struct observer_probe probes[] = {
+	OBSERVER_PROBE(dsi_display_find_mode),
+	OBSERVER_PROBE(dsi_display_validate_mode),
+	OBSERVER_PROBE(dsi_display_set_mode),
+	OBSERVER_PROBE(dsi_panel_switch),
+	OBSERVER_PROBE(dsi_panel_post_switch),
 };
-module_param_cb(calls, &calls_ops, NULL, 0444);
-MODULE_PARM_DESC(calls, "Number of observed mode lookup calls");
 
-static int count_lookup(struct kprobe *probe, struct pt_regs *regs)
+static int observer_return(struct kretprobe_instance *instance,
+			   struct pt_regs *regs)
 {
-	atomic64_inc(&calls);
+	struct kretprobe *rp = get_kretprobe(instance);
+	struct observer_probe *probe = container_of(rp, struct observer_probe, rp);
+	int rc = (int)regs_return_value(regs);
+
+	atomic64_inc(&probe->calls);
+	atomic_set(&probe->last_rc, rc);
+	if (rc < 0)
+		atomic64_inc(&probe->failures);
 	return 0;
 }
+NOKPROBE_SYMBOL(observer_return);
 
-static struct kprobe lookup_probe = {
-	.symbol_name = "msm_drm:dsi_display_find_mode",
-	.pre_handler = count_lookup,
+static int get_stats(char *buf, const struct kernel_param *kp)
+{
+	size_t i;
+	int len = 0;
+
+	for (i = 0; i < ARRAY_SIZE(probes) && len < PAGE_SIZE; i++) {
+		struct observer_probe *probe = &probes[i];
+
+		len += scnprintf(buf + len, PAGE_SIZE - len,
+				 "%s registered=%u calls=%lld failures=%lld last_rc=%d missed=%d\n",
+				 probe->name, probe->registered,
+				 atomic64_read(&probe->calls),
+				 atomic64_read(&probe->failures),
+				 atomic_read(&probe->last_rc),
+				 READ_ONCE(probe->rp.nmissed));
+	}
+	return len;
+}
+
+static const struct kernel_param_ops stats_ops = {
+	.get = get_stats,
 };
+module_param_cb(stats, &stats_ops, NULL, 0444);
+MODULE_PARM_DESC(stats, "Return-probe counters and missed instances");
+
+static void unregister_probes(size_t count)
+{
+	while (count) {
+		struct observer_probe *probe = &probes[--count];
+
+		if (probe->registered) {
+			unregister_kretprobe(&probe->rp);
+			probe->registered = false;
+		}
+	}
+}
 
 static int __init observer_init(void)
 {
-	int ret;
+	size_t i;
+	int rc;
 
 	if (strcmp(utsname()->release, NX809J_EXPECTED_RELEASE)) {
 		pr_err("nx809j_observer: kernel release mismatch\n");
 		return -EINVAL;
 	}
 	if (!observe) {
-		pr_info("nx809j_observer: passive mode, no probe registered\n");
+		pr_info("nx809j_observer: passive mode, no probes registered\n");
 		return 0;
 	}
-	ret = register_kprobe(&lookup_probe);
-	if (ret) {
-		pr_err("nx809j_observer: kprobe registration failed: %d\n", ret);
-		return ret;
+	for (i = 0; i < ARRAY_SIZE(probes); i++) {
+		rc = register_kretprobe(&probes[i].rp);
+		if (rc) {
+			pr_err("nx809j_observer: %s registration failed: %d\n",
+			       probes[i].name, rc);
+			unregister_probes(i);
+			return rc;
+		}
+		probes[i].registered = true;
 	}
-	registered = true;
-	pr_info("nx809j_observer: read-only mode lookup probe registered\n");
+	pr_info("nx809j_observer: diagnostic return probes registered\n");
 	return 0;
 }
 
 static void __exit observer_exit(void)
 {
-	if (registered)
-		unregister_kprobe(&lookup_probe);
+	unregister_probes(ARRAY_SIZE(probes));
 }
 
 module_init(observer_init);
 module_exit(observer_exit);
 MODULE_LICENSE("GPL");
-MODULE_DESCRIPTION("NX809J read-only display mode lookup observer");
-MODULE_VERSION("0.1.0");
+MODULE_DESCRIPTION("NX809J read-only display path observer");
+MODULE_VERSION("0.2.0");

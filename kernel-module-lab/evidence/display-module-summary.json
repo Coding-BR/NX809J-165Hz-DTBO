@@ -1,0 +1,383 @@
+{
+  "module_sha256": "085adb77a7af8a9899f9a033cd08e88cc1d7eca5b072aaa93dca0468a0739d7f",
+  "functions": {
+    "dsi_connector_get_modes": {
+      "size_bytes": 980,
+      "instruction_count": 245,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "__stack_chk_fail": 1,
+        "drm_connector_update_edid_property": 1,
+        "drm_dev_printk": 3,
+        "drm_mode_duplicate": 1,
+        "drm_mode_probed_add": 1,
+        "dsi_convert_to_drm_mode": 1,
+        "dsi_display_get_mode_count": 1,
+        "dsi_display_get_modes": 1,
+        "memcpy": 1,
+        "strlen": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_conn_mode_valid": {
+      "size_bytes": 676,
+      "instruction_count": 169,
+      "relocated_calls": {
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 3,
+        "drm_mode_vrefresh": 1,
+        "dsi_display_find_mode": 1,
+        "dsi_display_validate_mode": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_bridge_mode_set": {
+      "size_bytes": 264,
+      "instruction_count": 66,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "drm_dev_printk": 1,
+        "sde_encoder_get_connector": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "convert_to_dsi_mode": 1,
+        "msm_parse_mode_priv_info": 1
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "sde_connector_get_modes": {
+      "size_bytes": 612,
+      "instruction_count": 153,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "__stack_chk_fail": 1,
+        "_printk": 5,
+        "msm_property_set_blob": 1,
+        "msm_property_set_property": 1,
+        "sde_rm_get_resource_info": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 1,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "sde_connector_mode_valid": {
+      "size_bytes": 392,
+      "instruction_count": 98,
+      "relocated_calls": {
+        "__stack_chk_fail": 1,
+        "_printk": 3,
+        "sde_rm_get_resource_info": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 1,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_get_modes": {
+      "size_bytes": 428,
+      "instruction_count": 107,
+      "relocated_calls": {
+        "__kmalloc_noprof": 2,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 2,
+        "dsi_display_get_modes_helper": 1,
+        "dsi_panel_get_dfps_caps": 1,
+        "kfree": 1,
+        "mutex_lock": 1,
+        "mutex_unlock": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_get_modes_helper": {
+      "size_bytes": 2172,
+      "instruction_count": 543,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "__fortify_panic": 1,
+        "__kmalloc_cache_noprof": 2,
+        "__kmalloc_noprof": 6,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 4,
+        "dsi_display_adjust_mode_timing": 2,
+        "dsi_panel_calc_dsi_transfer_time": 1,
+        "dsi_panel_get_fps_switch_cmd": 1,
+        "dsi_panel_get_mode": 1,
+        "kfree": 8,
+        "kmemdup_noprof": 2,
+        "memcpy": 5
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_display_get_dfps_timing": 1
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_panel_get_mode_count": {
+      "size_bytes": 1236,
+      "instruction_count": 309,
+      "relocated_calls": {
+        "__kmalloc_noprof": 2,
+        "drm_dev_printk": 3,
+        "kfree": 1,
+        "strcmp": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 9,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_panel_get_mode": {
+      "size_bytes": 10136,
+      "instruction_count": 2534,
+      "relocated_calls": {
+        "__drm_dev_dbg": 27,
+        "__fortify_panic": 1,
+        "__kmalloc_cache_noprof": 2,
+        "__kmalloc_noprof": 12,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 40,
+        "dsi_panel_parse_freq_step_table": 1,
+        "kfree": 6,
+        "msm_get_src_bpc": 2,
+        "mutex_lock": 1,
+        "mutex_unlock": 1,
+        "sde_dsc_populate_dsc_config": 1,
+        "sde_dsc_populate_dsc_private_params": 1,
+        "sde_vdc_populate_config": 1,
+        "strcmp": 4
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_panel_parse_cmd_sets_sub": 1
+      },
+      "indirect_call_sites": 68,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_find_mode": {
+      "size_bytes": 552,
+      "instruction_count": 138,
+      "relocated_calls": {
+        "__kvmalloc_node_noprof": 2,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 1,
+        "dsi_display_get_modes": 1,
+        "dsi_display_mode_match": 1,
+        "kvfree": 1,
+        "mutex_lock": 2,
+        "mutex_unlock": 2
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_mode_match": {
+      "size_bytes": 272,
+      "instruction_count": 68,
+      "relocated_calls": {},
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_validate_mode": {
+      "size_bytes": 608,
+      "instruction_count": 152,
+      "relocated_calls": {
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 2,
+        "dsi_ctrl_validate_timing": 2,
+        "dsi_panel_validate_mode": 1,
+        "dsi_phy_validate_mode": 2,
+        "memcpy": 1,
+        "mutex_lock": 1,
+        "mutex_unlock": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_display_validate_mode_seamless": 1
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_validate_mode_change": {
+      "size_bytes": 1064,
+      "instruction_count": 266,
+      "relocated_calls": {
+        "__drm_dev_dbg": 4,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 2,
+        "dsi_panel_get_dfps_caps": 1,
+        "mutex_lock": 1,
+        "mutex_unlock": 1,
+        "sde_evtlog_log": 6
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_set_mode": {
+      "size_bytes": 2512,
+      "instruction_count": 628,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "__kmalloc_cache_noprof": 2,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 13,
+        "dsi_ctrl_async_timing_update": 3,
+        "dsi_ctrl_update_host_config": 4,
+        "dsi_panel_get_dfps_caps": 1,
+        "dsi_panel_get_host_cfg_for_mode": 1,
+        "dsi_phy_dynamic_refresh_clear": 2,
+        "dsi_phy_dynamic_refresh_trigger_sel": 2,
+        "dsi_phy_set_timing_params": 4,
+        "memcpy": 3,
+        "mutex_lock": 1,
+        "mutex_unlock": 1,
+        "sde_evtlog_log": 5
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_display_dynamic_clk_configure_cmd": 1,
+        "dsi_display_dynamic_clk_switch_vid": 1,
+        "dsi_display_validate_dms_fps": 1
+      },
+      "indirect_call_sites": 2,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_adjust_mode_timing": {
+      "size_bytes": 648,
+      "instruction_count": 162,
+      "relocated_calls": {},
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_display_get_dfps_timing": {
+      "size_bytes": 1628,
+      "instruction_count": 407,
+      "relocated_calls": {
+        "__drm_dev_dbg": 6,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 3,
+        "dsi_panel_get_dfps_caps": 1,
+        "sde_evtlog_log": 2
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_display_dfps_calc_front_porch": 2
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_panel_get_fps_switch_cmd": {
+      "size_bytes": 748,
+      "instruction_count": 187,
+      "relocated_calls": {
+        "__drm_dev_dbg": 3,
+        "__stack_chk_fail": 1,
+        "drm_dev_printk": 3,
+        "mutex_lock": 1,
+        "mutex_unlock": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_panel_parse_cmd_sets_sub": 2
+      },
+      "indirect_call_sites": 7,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_ctrl_validate_timing": {
+      "size_bytes": 88,
+      "instruction_count": 22,
+      "relocated_calls": {
+        "drm_dev_printk": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_phy_validate_mode": {
+      "size_bytes": 112,
+      "instruction_count": 28,
+      "relocated_calls": {
+        "__drm_dev_dbg": 1,
+        "drm_dev_printk": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {},
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_panel_switch": {
+      "size_bytes": 164,
+      "instruction_count": 41,
+      "relocated_calls": {
+        "drm_dev_printk": 2,
+        "mutex_lock": 1,
+        "mutex_unlock": 1,
+        "zte_panel_send_uevent": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_panel_tx_cmd_set": 1
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    },
+    "dsi_panel_post_switch": {
+      "size_bytes": 144,
+      "instruction_count": 36,
+      "relocated_calls": {
+        "drm_dev_printk": 2,
+        "mutex_lock": 1,
+        "mutex_unlock": 1
+      },
+      "relocated_tail_branches": {},
+      "resolved_local_calls": {
+        "dsi_panel_tx_cmd_set": 1
+      },
+      "indirect_call_sites": 0,
+      "unresolved_direct_calls": 0,
+      "exported_in_module": false
+    }
+  },
+  "missing_or_ambiguous_functions": [],
+  "note": "Análise estática parcial. Chamadas indiretas, código inline e execução não são resolvidos."
+}

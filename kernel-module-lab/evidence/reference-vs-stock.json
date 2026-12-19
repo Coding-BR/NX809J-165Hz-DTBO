@@ -1,0 +1,350 @@
+{
+  "stock_sha256": "085adb77a7af8a9899f9a033cd08e88cc1d7eca5b072aaa93dca0468a0739d7f",
+  "functions": {
+    "dsi_connector_get_modes": {
+      "stock_size": 980,
+      "reference_size": 972,
+      "opcode_sequence_similarity": 0.4467,
+      "instruction_words_equal": false,
+      "stock_relocations": 29,
+      "reference_relocations": 29,
+      "instruction_word_similarity": 0.5615,
+      "common_display_calls": [
+        "dsi_convert_to_drm_mode",
+        "dsi_display_get_mode_count",
+        "dsi_display_get_modes"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_conn_mode_valid": {
+      "stock_size": 676,
+      "reference_size": 672,
+      "opcode_sequence_similarity": 0.8487,
+      "instruction_words_equal": false,
+      "stock_relocations": 19,
+      "reference_relocations": 19,
+      "instruction_word_similarity": 0.6647,
+      "common_display_calls": [
+        "dsi_display_find_mode",
+        "dsi_display_validate_mode"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_bridge_mode_set": {
+      "stock_size": 264,
+      "reference_size": 260,
+      "opcode_sequence_similarity": 0.9313,
+      "instruction_words_equal": false,
+      "stock_relocations": 17,
+      "reference_relocations": 17,
+      "instruction_word_similarity": 0.8702,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "sde_connector_get_modes": {
+      "stock_size": 612,
+      "reference_size": 608,
+      "opcode_sequence_similarity": 0.9377,
+      "instruction_words_equal": false,
+      "stock_relocations": 38,
+      "reference_relocations": 38,
+      "instruction_word_similarity": 0.8459,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 1,
+      "reference_indirect_calls": 1
+    },
+    "sde_connector_mode_valid": {
+      "stock_size": 392,
+      "reference_size": 388,
+      "opcode_sequence_similarity": 0.9538,
+      "instruction_words_equal": false,
+      "stock_relocations": 21,
+      "reference_relocations": 21,
+      "instruction_word_similarity": 0.9026,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 1,
+      "reference_indirect_calls": 1
+    },
+    "dsi_display_get_modes": {
+      "stock_size": 428,
+      "reference_size": 420,
+      "opcode_sequence_similarity": 0.8679,
+      "instruction_words_equal": false,
+      "stock_relocations": 20,
+      "reference_relocations": 20,
+      "instruction_word_similarity": 0.7736,
+      "common_display_calls": [
+        "dsi_display_get_modes_helper",
+        "dsi_panel_get_dfps_caps"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_get_modes_helper": {
+      "stock_size": 2172,
+      "reference_size": 2184,
+      "opcode_sequence_similarity": 0.483,
+      "instruction_words_equal": false,
+      "stock_relocations": 71,
+      "reference_relocations": 71,
+      "instruction_word_similarity": 0.5822,
+      "common_display_calls": [
+        "dsi_display_adjust_mode_timing",
+        "dsi_display_get_dfps_timing",
+        "dsi_panel_calc_dsi_transfer_time",
+        "dsi_panel_get_fps_switch_cmd",
+        "dsi_panel_get_mode"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_panel_get_mode_count": {
+      "stock_size": 1236,
+      "reference_size": 1204,
+      "opcode_sequence_similarity": 0.7934,
+      "instruction_words_equal": false,
+      "stock_relocations": 41,
+      "reference_relocations": 41,
+      "instruction_word_similarity": 0.8033,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 9,
+      "reference_indirect_calls": 9
+    },
+    "dsi_panel_get_mode": {
+      "stock_size": 10136,
+      "reference_size": 10084,
+      "opcode_sequence_similarity": 0.5195,
+      "instruction_words_equal": false,
+      "stock_relocations": 587,
+      "reference_relocations": 567,
+      "instruction_word_similarity": 0.6437,
+      "common_display_calls": [
+        "dsi_panel_parse_cmd_sets_sub",
+        "dsi_panel_parse_freq_step_table"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 68,
+      "reference_indirect_calls": 68
+    },
+    "dsi_display_find_mode": {
+      "stock_size": 552,
+      "reference_size": 548,
+      "opcode_sequence_similarity": 0.9236,
+      "instruction_words_equal": false,
+      "stock_relocations": 17,
+      "reference_relocations": 17,
+      "instruction_word_similarity": 0.88,
+      "common_display_calls": [
+        "dsi_display_get_modes",
+        "dsi_display_mode_match"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_mode_match": {
+      "stock_size": 272,
+      "reference_size": 272,
+      "opcode_sequence_similarity": 1.0,
+      "instruction_words_equal": true,
+      "stock_relocations": 0,
+      "reference_relocations": 0,
+      "instruction_word_similarity": 1.0,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_validate_mode": {
+      "stock_size": 608,
+      "reference_size": 596,
+      "opcode_sequence_similarity": 0.9302,
+      "instruction_words_equal": false,
+      "stock_relocations": 31,
+      "reference_relocations": 31,
+      "instruction_word_similarity": 0.8239,
+      "common_display_calls": [
+        "dsi_ctrl_validate_timing",
+        "dsi_display_validate_mode_seamless",
+        "dsi_panel_validate_mode",
+        "dsi_phy_validate_mode"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_validate_mode_change": {
+      "stock_size": 1064,
+      "reference_size": 1060,
+      "opcode_sequence_similarity": 0.4369,
+      "instruction_words_equal": false,
+      "stock_relocations": 64,
+      "reference_relocations": 64,
+      "instruction_word_similarity": 0.6441,
+      "common_display_calls": [
+        "dsi_panel_get_dfps_caps"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_set_mode": {
+      "stock_size": 2512,
+      "reference_size": 2512,
+      "opcode_sequence_similarity": 0.6131,
+      "instruction_words_equal": false,
+      "stock_relocations": 144,
+      "reference_relocations": 144,
+      "instruction_word_similarity": 0.7946,
+      "common_display_calls": [
+        "dsi_ctrl_async_timing_update",
+        "dsi_ctrl_update_host_config",
+        "dsi_display_dynamic_clk_configure_cmd",
+        "dsi_display_dynamic_clk_switch_vid",
+        "dsi_display_validate_dms_fps",
+        "dsi_panel_get_dfps_caps",
+        "dsi_panel_get_host_cfg_for_mode",
+        "dsi_phy_dynamic_refresh_clear",
+        "dsi_phy_dynamic_refresh_trigger_sel",
+        "dsi_phy_set_timing_params"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 2,
+      "reference_indirect_calls": 2
+    },
+    "dsi_display_adjust_mode_timing": {
+      "stock_size": 648,
+      "reference_size": 644,
+      "opcode_sequence_similarity": 0.8793,
+      "instruction_words_equal": false,
+      "stock_relocations": 0,
+      "reference_relocations": 0,
+      "instruction_word_similarity": 0.6873,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_display_get_dfps_timing": {
+      "stock_size": 1628,
+      "reference_size": 1856,
+      "opcode_sequence_similarity": 0.2755,
+      "instruction_words_equal": false,
+      "stock_relocations": 69,
+      "reference_relocations": 100,
+      "instruction_word_similarity": 0.186,
+      "common_display_calls": [
+        "dsi_panel_get_dfps_caps"
+      ],
+      "stock_only_display_calls": [
+        "dsi_display_dfps_calc_front_porch"
+      ],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_panel_get_fps_switch_cmd": {
+      "stock_size": 748,
+      "reference_size": 744,
+      "opcode_sequence_similarity": 0.9169,
+      "instruction_words_equal": false,
+      "stock_relocations": 35,
+      "reference_relocations": 35,
+      "instruction_word_similarity": 0.8472,
+      "common_display_calls": [
+        "dsi_panel_parse_cmd_sets_sub"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 7,
+      "reference_indirect_calls": 7
+    },
+    "dsi_ctrl_validate_timing": {
+      "stock_size": 88,
+      "reference_size": 84,
+      "opcode_sequence_similarity": 0.8837,
+      "instruction_words_equal": false,
+      "stock_relocations": 7,
+      "reference_relocations": 7,
+      "instruction_word_similarity": 0.8837,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_phy_validate_mode": {
+      "stock_size": 112,
+      "reference_size": 108,
+      "opcode_sequence_similarity": 0.8364,
+      "instruction_words_equal": false,
+      "stock_relocations": 8,
+      "reference_relocations": 8,
+      "instruction_word_similarity": 0.8364,
+      "common_display_calls": [],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_panel_switch": {
+      "stock_size": 164,
+      "reference_size": 160,
+      "opcode_sequence_similarity": 0.9136,
+      "instruction_words_equal": false,
+      "stock_relocations": 13,
+      "reference_relocations": 13,
+      "instruction_word_similarity": 0.8642,
+      "common_display_calls": [
+        "dsi_panel_tx_cmd_set"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    },
+    "dsi_panel_post_switch": {
+      "stock_size": 144,
+      "reference_size": 140,
+      "opcode_sequence_similarity": 0.9014,
+      "instruction_words_equal": false,
+      "stock_relocations": 12,
+      "reference_relocations": 12,
+      "instruction_word_similarity": 0.8451,
+      "common_display_calls": [
+        "dsi_panel_tx_cmd_set"
+      ],
+      "stock_only_display_calls": [],
+      "reference_only_display_calls": [],
+      "stock_indirect_calls": 0,
+      "reference_indirect_calls": 0
+    }
+  },
+  "note": "A comparação ignora operandos e chamadas indiretas. Semelhança de opcodes não comprova equivalência semântica ou ABI."
+}

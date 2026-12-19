@@ -1,0 +1,31 @@
+{
+  "reference_repository": "Coding-BR/android_kernel_nubia_sm8850_qwjujube",
+  "reference_commit": "efee6f411184886b0fbdaf63fc9db36b3ed96036",
+  "source_archive_sha256": "627326b173a661c2e6a27f56d25f5088b46e2e75706510be31c2b384557b5a84",
+  "compiler_revision": "b718bcaf8c198c82f3021447d943401e3ab5bd54",
+  "object_build": {
+    "passed": true,
+    "objects": [
+      "sde/sde_connector.o",
+      "dsi/dsi_display.o",
+      "dsi/dsi_drm.o",
+      "dsi/dsi_panel.o",
+      "dsi/dsi_ctrl.o",
+      "dsi/dsi_phy.o"
+    ]
+  },
+  "full_module_build": {
+    "passed": false,
+    "errors": [
+      "undeclared sde_hdcp_version"
+    ],
+    "earlier_attempt_additional_errors": [
+      "conflicting types for spec_sync_wait_bind_array"
+    ]
+  },
+  "environment": "Base experimental OP15r GKI 6.12.38 com cabeçalhos fixados da referência REDMAGIC",
+  "runtime_tested": false,
+  "display_165_enabled": false,
+  "partitions_written": false,
+  "note": "Os objetos foram compilados isoladamente. A fonte de referência não foi comprovada como origem exata do módulo stock."
+}
