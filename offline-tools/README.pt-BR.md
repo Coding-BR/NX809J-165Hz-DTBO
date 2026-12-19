@@ -22,6 +22,14 @@ python offline-tools/build_candidate.py --stock caminho/stock.img --reference ca
 
 Os caminhos de saída precisam ser novos. O resultado contém o payload DTBO sem assinatura ou rodapé AVB. O relatório registra os hashes e as limitações.
 
+Para auditar as alterações de propriedades contra a base e a referência, execute
+
+```sh
+python3 offline-tools/audit_candidate.py --stock caminho/stock.img --candidate offline-candidate/nx809j_165_unsigned.dtbo --reference caminho/dtbo_v2_165.img
+```
+
+A auditoria exige que apenas a entrada 26 mude, que os quatro modos existentes recebam apenas a alteração de comando de transição e que o novo modo corresponda à referência.
+
 ## Validação independente
 
 Em Linux com `device-tree-compiler` e Python 3 instalados, execute
