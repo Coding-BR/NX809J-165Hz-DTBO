@@ -32,4 +32,14 @@ python3 offline-tools/validate_dtc.py caminho/stock.img offline-candidate/nx809j
 
 O teste usa `dtc` e `fdtget` para decodificar as 41 entradas e confirmar os cinco modos. O teste foi executado em um contêiner Docker descartável com o DTBO stock do aparelho analisado. O caminho do nó `fragment@123` é específico dessa base.
 
+## Conferir a referência do Verified Boot
+
+Com uma cópia somente leitura do `vbmeta` correspondente ao slot, é possível comparar o descritor de hash com os dois arquivos. O comando retorna código 2 se algum deles não corresponder.
+
+```sh
+python3 offline-tools/check_avb_hash.py --vbmeta caminho/vbmeta.img --stock caminho/stock.img --candidate offline-candidate/nx809j_165_unsigned.dtbo
+```
+
+No aparelho analisado, o descritor de `vbmeta_a` correspondeu ao DTBO original e divergiu do candidato. O teste compara hashes e não verifica a assinatura do `vbmeta`. A validação criptográfica do dispositivo depende da cadeia de confiança do fabricante. Consulte a [documentação do Android Verified Boot](https://android.googlesource.com/platform/external/avb/+/refs/heads/main/README.md).
+
 Os arquivos de firmware, backups e candidatos ficam fora do Git por padrão. O repositório contém somente ferramentas e documentação para reproduzir a análise.
