@@ -1,0 +1,24 @@
+{
+  "stock_sha256": "085adb77a7af8a9899f9a033cd08e88cc1d7eca5b072aaa93dca0468a0739d7f",
+  "function_count": 21,
+  "instruction_word_similarity": {
+    "redmagic_higher": 17,
+    "oneplus_higher": 0,
+    "equal": 4,
+    "redmagic_mean": 0.7591,
+    "oneplus_mean": 0.7173
+  },
+  "opcode_sequence_similarity": {
+    "redmagic_higher": 1,
+    "oneplus_higher": 1,
+    "equal": 19,
+    "redmagic_mean": 0.7758,
+    "oneplus_mean": 0.7725
+  },
+  "identical_instruction_words": {
+    "redmagic": [
+      "dsi_display_mode_match"
+    ],
+    "oneplus": []
+  }
+}

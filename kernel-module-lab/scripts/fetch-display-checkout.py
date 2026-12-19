@@ -15,11 +15,13 @@ ROOTS = ("vendor/qcom/opensource/display-drivers",
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--reference", choices=("redmagic", "oneplus"), default="redmagic")
     args = parser.parse_args()
     try:
         if args.output.exists():
             raise ValueError("O destino já existe")
-        lock = json.loads((LAB / "display-reference-lock.json").read_text(encoding="utf-8"))
+        lock_name = "display-reference-lock.json" if args.reference == "redmagic" else "oneplus-display-reference-lock.json"
+        lock = json.loads((LAB / lock_name).read_text(encoding="utf-8"))
         args.output.parent.mkdir(parents=True, exist_ok=True)
 
         def git(*arguments: str) -> None:

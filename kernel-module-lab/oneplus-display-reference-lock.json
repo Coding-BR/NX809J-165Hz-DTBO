@@ -1,0 +1,7 @@
+{
+  "repository": "OnePlusOSS/android_kernel_modules_and_devicetree_oneplus_sm8850",
+  "commit": "4c03af1d6d462b9573a7a9f85b983c6bae49497a",
+  "header_reference_commit": "efee6f411184886b0fbdaf63fc9db36b3ed96036",
+  "archive_sha256": "aa43d5b209e1e1e5dba666e125f3bb64f37740614f015b5766f7902461ab4d74",
+  "compile_headers": []
+}

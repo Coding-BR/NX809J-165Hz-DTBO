@@ -1,0 +1,29 @@
+{
+  "reference_repository": "OnePlusOSS/android_kernel_modules_and_devicetree_oneplus_sm8850",
+  "reference_commit": "4c03af1d6d462b9573a7a9f85b983c6bae49497a",
+  "source_archive_sha256": "aa43d5b209e1e1e5dba666e125f3bb64f37740614f015b5766f7902461ab4d74",
+  "header_reference_commit": "efee6f411184886b0fbdaf63fc9db36b3ed96036",
+  "environment": "Base experimental OP15r GKI 6.12.38 e cabeçalhos REDMAGIC fixados",
+  "object_build": {
+    "passed": true,
+    "objects": [
+      "sde/sde_connector.o",
+      "dsi/dsi_display.o",
+      "dsi/dsi_drm.o",
+      "dsi/dsi_panel.o",
+      "dsi/dsi_ctrl.o",
+      "dsi/dsi_phy.o"
+    ]
+  },
+  "full_module_build": {
+    "passed": false,
+    "errors": [
+      "linux/gunyah/gh_rm_drv.h não encontrado",
+      "linux/gunyah/gh_msgq.h não encontrado"
+    ]
+  },
+  "runtime_tested": false,
+  "display_165_enabled": false,
+  "partitions_written": false,
+  "note": "A base experimental não reproduz a configuração exata do fabricante. O erro não demonstra falha da compilação oficial OnePlus."
+}

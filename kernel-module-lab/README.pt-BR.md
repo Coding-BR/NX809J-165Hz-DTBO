@@ -31,6 +31,8 @@ A imagem de referência identifica o GKI utilizado no boot. O DTBO ativo e o msm
 
 Leia [a validação técnica](docs/validation.pt-BR.md) a [análise de seleção de modos](docs/display-selection.pt-BR.md) e [o ensaio no aparelho](docs/stock-display-runtime.pt-BR.md) antes de usar qualquer artefato.
 
+Consulte também a [comparação REDMAGIC e OnePlus](docs/compare-display-sources.pt-BR.md).
+
 ## Testes locais
 
 Na raiz do repositório:
