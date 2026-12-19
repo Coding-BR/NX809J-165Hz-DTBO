@@ -15,7 +15,7 @@ O KernelSU pode distribuir scripts e, em princípio, iniciar o carregamento de u
 
 ## O que falta demonstrar
 
-1. Obter a configuração, os cabeçalhos, a ferramenta de compilação e os símbolos de versão correspondentes ao kernel em execução. Os artefatos locais encontrados para outro kernel não servem como prova de compatibilidade.
+1. A configuração do kernel em execução foi extraída localmente de /proc/config.gz. Ainda são necessários cabeçalhos, ferramenta de compilação e símbolos de versão correspondentes. O kernel informa Clang 20. Os artefatos locais encontrados para outro kernel não servem como prova de compatibilidade.
 2. Validar a ABI e as estruturas internas do msm_drm deste firmware. O código de referência consultado é de outra compilação e pode divergir.
 3. Projetar uma integração que registre o modo e mantenha sincronizados os parâmetros DSI/PHY, os comandos do painel e a volta aos modos originais. Instrumentação de funções por si só não implementa isso.
 4. Validar primeiro o carregamento e a remoção de um módulo sem alterações de hardware. Qualquer teste que mude o driver exige um plano de recuperação e pode travar o aparelho.
@@ -30,3 +30,4 @@ Referências
 - [Módulos KernelSU](https://github.com/tiann/KernelSU/blob/main/website/docs/guide/module.md)
 - [Compatibilidade de módulos Android](https://source.android.com/docs/core/architecture/kernel/abi-monitor)
 - [Eventos kprobe](https://docs.kernel.org/trace/kprobetrace.html)
+- [Proveniência do laboratório RM11](https://github.com/Coding-BR/rm11pro-canoe-dock/blob/main/docs/project-notes/13-kernel-lab-provenance.md) descreve uma base de referência com lacunas de código.
